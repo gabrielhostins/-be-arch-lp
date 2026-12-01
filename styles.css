@@ -166,6 +166,9 @@ h3{font-size:1.35rem}
 .atuacao-text h2{margin-bottom:1.1rem}
 .atuacao-text p{color:var(--muted)}
 .atuacao-lists{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.atuacao-center{max-width:720px;margin:0 auto;text-align:center}
+.atuacao-center h2{margin:.5rem 0 1.2rem}
+.atuacao-center p{color:var(--muted);font-size:1.08rem}
 .uf h3{color:var(--brown);font-size:1.15rem;margin-bottom:1rem;padding-bottom:.6rem;border-bottom:1px solid var(--taupe)}
 .cities{list-style:none;display:flex;flex-direction:column;gap:.55rem}
 .cities li{position:relative;padding-left:22px;color:var(--ink);font-size:1rem}
